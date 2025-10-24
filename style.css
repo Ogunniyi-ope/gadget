@@ -1,0 +1,192 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: Arial, sans-serif;
+}
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 30px;
+  background-color: #fff;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.img1 img {
+  height: 50px;
+}
+
+/* --- Navigation menu --- */
+.menu {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.menu a:hover {
+  color: #007bff;
+}
+
+/* --- Shop icons --- */
+.shop1 img {
+  width: 25px;
+  margin-left: 15px;
+}
+
+/* --- Hamburger button --- */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background: #333;
+  border-radius: 2px;
+  transition: 0.3s;
+}
+
+
+aside {
+  width: 200px;
+  height: 500px;
+  padding: 1rem;
+}
+main {
+  flex: 1;
+  padding: 1rem;
+  background: white;
+}
+.container {
+  flex: 1;
+  display: flex;
+}
+.promo {
+  text-align: center;
+  background-color: tomato;
+  color: white;
+  padding: 15px;
+}
+.nav-section {
+  justify-content: flex-start;
+}
+.charger-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 20px;
+  cursor: pointer;
+}
+.charger-section .charge-section {
+  padding: 1rem;
+  line-height: 30px;
+}
+.charger-section :hover {
+  border: 1px solid black;
+}
+footer {
+  background-color: tomato;
+  height: 50vh;
+}
+.shop-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 50px;
+  margin: 50px;
+  font-size: 14px;
+}
+#email {
+  width: 150px;
+  height: 10px;
+  padding: 20px;
+  border-radius: 6px;
+  border-color: white;
+}
+button {
+  padding: 15px;
+  padding-left: 20px;
+  padding-right: 20px;
+  width: 120px;
+  background-color: black;
+  color: white;
+  font-size: 16px;
+  border-radius: 6px;
+}
+button:hover {
+  background-color: grey;
+}
+.shop-section .shop {
+  line-height: 50px;
+}
+#sub {
+  justify-content: flex-end;
+  margin-left: 100px;
+}
+.last-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  font-size: 14px;
+}
+.last-img {
+  display: flex;
+  gap: 10px;
+}
+/* --- Header layout --- */
+
+/* --- Mobile view --- */
+@media (max-width: 768px) {
+  .menu {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    background: #fff;
+    flex-direction: column;
+    width: 200px;
+    text-align: left;
+    padding: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    display: none;
+  }
+
+  .menu.active {
+    display: flex;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .shop1 {
+    display: none;
+  }
+  .charger-section{
+    flex-direction: column;
+    flex-wrap: wrap;
+  }
+}
+
+/* --- Hamburger animation --- */
+.hamburger.active span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+.hamburger.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -5px);
+}
+
+
